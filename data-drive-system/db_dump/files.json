@@ -1,0 +1,42 @@
+[{
+  "_id": {
+    "$oid": "689ae4cebb406758be6321f9"
+  },
+  "originalName": "photo-1498050108023-c5249f4df085.avif",
+  "mimeType": "image/avif",
+  "size": 106900,
+  "path": "uploads\\1754981582264-photo-1498050108023-c5249f4df085.avif",
+  "owner": {
+    "$oid": "689a62fe6174404c35ed1c75"
+  },
+  "folder": null,
+  "createdAt": {
+    "$date": "2025-08-12T06:53:02.276Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-12T06:53:02.276Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "689ae4d7bb406758be632200"
+  },
+  "originalName": "Reg_certificate_jayatri.jpg",
+  "mimeType": "image/jpeg",
+  "size": 47711,
+  "path": "uploads\\1754981591645-Reg_certificate_jayatri.jpg",
+  "owner": {
+    "$oid": "689a62fe6174404c35ed1c75"
+  },
+  "folder": {
+    "$oid": "689a65d591a7f52363e1ffa0"
+  },
+  "createdAt": {
+    "$date": "2025-08-12T06:53:11.649Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-12T06:53:11.649Z"
+  },
+  "__v": 0
+}]

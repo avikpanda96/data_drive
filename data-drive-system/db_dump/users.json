@@ -1,0 +1,14 @@
+[{
+  "_id": {
+    "$oid": "689a62fe6174404c35ed1c75"
+  },
+  "email": "avikpanda96@gmail.com",
+  "password": "$2b$10$WpMuQtzpRf8u.FWu.rsW8e5WY.a2yvk4zWO0wTmwEYySoUD8ujIyy",
+  "createdAt": {
+    "$date": "2025-08-11T21:39:10.216Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-11T21:39:10.216Z"
+  },
+  "__v": 0
+}]
